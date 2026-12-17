@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>INTO OZ vương miện thêu tên</title>
+<meta name="claude:search" content="Trang bán hàng của INTO OZ, đồ nỉ khâu tay cho trẻ em. Người xem gõ tên bé, chọn màu nỉ, chủ đề và chóp, rồi xem vương miện 3D được thêu tên từng mũi chỉ. Có huy hiệu, đũa phép, charm cờ, kẹo nhung, và phần gửi mẫu đặt hàng qua Zalo hoặc Instagram. Custom felt birthday crown builder, handmade shop landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vương miện nỉ khâu tay thêu tên bé. Gõ tên, chọn màu, xem mẫu ngay rồi gửi cho INTO OZ.">
+<meta name="theme-color" content="#DE2239">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23DE2239'/%3E%3Cpath d='M5 24V13l6 5 5-11 5 11 6-5v11z' fill='%23DFE67E'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/playwrite-vn-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="bo-qua" href="#thu" data-en="Skip to the crown builder">Tới phần thử vương miện</a>
+
+<header class="dau">
+  <a class="hieu" href="#thu" aria-label="INTO OZ"><span>into</span> OZ</a>
+  <nav aria-label="Trang">
+    <a href="#mon" data-en="More felt things">Món khác</a>
+    <a href="#gap" data-en="Workshops">Workshop</a>
+    <a class="nav-dat" href="#dat" data-en="Order">Đặt hàng</a>
+    <button type="button" id="ngonngu" aria-label="Switch to English">EN</button>
+  </nav>
+</header>
+
+<main>
+<section class="thu" id="thu" aria-labelledby="h-thu">
+  <div class="san-khau">
+    <canvas id="vuongmien" tabindex="0" role="img" aria-label="Mẫu vương miện nỉ 3D thêu tên bé"></canvas>
+    <svg class="du-phong" viewBox="0 0 400 260" aria-hidden="true"><path id="dp-than" d="M40 220V110l60 46 40-86 60-50 60 50 40 86 60-46v110z" fill="#F2789F" stroke="#FFF6EA" stroke-width="5" stroke-dasharray="11 8" stroke-linejoin="round"/><text id="dp-ten" x="200" y="188" text-anchor="middle" font-family="Playwrite VN" font-size="46" fill="#C9155B">An</text></svg>
+    <p class="meo" id="meo" data-en="Drag to turn it around">Kéo để xoay</p>
+  </div>
+
+  <form class="ban-may" id="banmay" autocomplete="off">
+    <h1 id="h-thu" data-en="Type a name, watch it stitched">Gõ tên bé, thêu thành vương miện</h1>
+    <p class="dan" data-en="Hand-sewn felt crowns, one name on each. Pick a colour and a theme, then send your design to INTO OZ.">Vương miện nỉ khâu tay, mỗi chiếc một cái tên. Chọn màu, chọn chủ đề, rồi gửi mẫu cho INTO OZ may.</p>
+
+    <div class="nhan">
+      <label class="o-ten" for="ten"><span data-en="Child's name">Tên bé</span><input id="ten" name="ten" type="text" maxlength="12" spellcheck="false" autocapitalize="words" placeholder="An"></label>
+      <label class="o-tuoi" for="tuoi"><span data-en="Age">Tuổi</span><select id="tuoi" name="tuoi"></select></label>
+    </div>
+
+    <fieldset><legend data-en="Felt colour">Màu nỉ</legend><div class="mau" id="o-mau"></div></fieldset>
+    <fieldset><legend data-en="Theme">Chủ đề</legend><div class="chon" id="o-chude"></div></fieldset>
+    <details class="them">
+      <summary data-en="Shape, thread and tips">Dáng, màu chỉ và chóp</summary>
+      <fieldset><legend data-en="Shape">Dáng</legend><div class="chon" id="o-dang"></div></fieldset>
+      <fieldset><legend data-en="Thread colour">Màu chỉ</legend><div class="mau nho" id="o-chi"></div></fieldset>
+      <fieldset><legend data-en="On the tips">Trên chóp</legend><div class="chon" id="o-chop"></div></fieldset>
+    </details>
+    <p class="an-toan" id="antoan" hidden data-en="Under 3: embroidery only, no beads, sequins or pompoms, so nothing small can come off.">Bé dưới 3 tuổi: chỉ thêu, không đính cườm, kim sa hay pompom, để không có hạt nhỏ rơi ra.</p>
+
+    <div class="hang-nut">
+      <a class="nut" href="#dat" data-en="Order this one">Đặt chiếc này</a>
+      <span class="gia" id="gia-vm"></span>
+    </div>
+  </form>
+</section>
+
+<section class="mon" id="mon" aria-labelledby="h-mon">
+  <div class="mep mep-hong" aria-hidden="true"></div>
+  <div class="khung">
+    <h2 id="h-mon" data-en="To go with the crown">Đi cùng vương miện</h2>
+    <div class="ban">
+      <article class="vat vat-lon">
+        <canvas id="p-huyhieu" role="img" aria-label="Huy hiệu nỉ có tên bé"></canvas>
+        <div class="chu"><h3 data-en="Name badge">Huy hiệu tên</h3><p data-en="The name is spelled out in letter beads. Pin it on a backpack or a birthday shirt.">Tên bé xếp bằng hạt chữ. Cài lên ba lô hay áo sinh nhật.</p><div class="duoi"><button type="button" class="them-don" data-mon="huyHieu" aria-pressed="false"></button><span class="gia" data-gia="huyHieu"></span></div></div>
+      </article>
+      <article class="vat">
+        <canvas id="p-duaphep" role="img" aria-label="Đũa phép ngôi sao nỉ"></canvas>
+        <div class="chu"><h3 data-en="Star wand">Đũa phép</h3><p data-en="A stuffed star, a wooden stick and long ribbons.">Ngôi sao nhồi bông, cán gỗ, ruy băng dài.</p><div class="duoi"><button type="button" class="them-don" data-mon="duaPhep" aria-pressed="false"></button><span class="gia" data-gia="duaPhep"></span></div></div>
+      </article>
+      <article class="vat">
+        <canvas id="p-charm" role="img" aria-label="Charm cờ nỉ cài kim băng"></canvas>
+        <div class="chu"><h3 data-en="Pennant charm">Charm cờ</h3><p data-en="A little felt flag on a gold pin, for bags.">Lá cờ nỉ nhỏ trên kim băng vàng, treo túi.</p><div class="duoi"><button type="button" class="them-don" data-mon="charm" aria-pressed="false"></button><span class="gia" data-gia="charm"></span></div></div>
+      </article>
+      <article class="vat">
+        <canvas id="p-keonhung" role="img" aria-label="Kẹo nhung treo cây thông"></canvas>
+        <div class="chu"><h3 data-en="Velvet candy">Kẹo nhung</h3><p data-en="Soft velvet sweets to hang on the tree.">Viên kẹo nhung mềm để treo cây thông.</p><div class="duoi"><button type="button" class="them-don" data-mon="keoNhung" aria-pressed="false"></button><span class="gia" data-gia="keoNhung"></span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="dat" id="dat" aria-labelledby="h-dat">
+  <div class="mep mep-chanh" aria-hidden="true"></div>
+  <div class="khung luoi-dat">
+    <figure class="phieu">
+      <canvas id="anhmau" width="1000" height="760" role="img" aria-label="Ảnh chụp mẫu vương miện đang chọn"></canvas>
+      <figcaption id="tomtat"></figcaption>
+    </figure>
+    <div class="gui">
+      <h2 id="h-dat" data-en="Send us your design">Gửi mẫu cho tụi mình</h2>
+      <div class="hai-o">
+        <label for="ngay"><span data-en="Needed by">Cần trước ngày</span><input id="ngay" name="ngay" type="date"></label>
+        <label for="ghichu"><span data-en="Anything else?">Dặn thêm</span><input id="ghichu" name="ghichu" type="text" maxlength="160" placeholder="Bé thích khủng long" data-en-ph="She loves dinosaurs"></label>
+      </div>
+      <label class="o-tin" for="tin"><span data-en="Message to send">Tin nhắn sẽ gửi</span><textarea id="tin" rows="7" readonly></textarea></label>
+      <div class="hang-nut">
+        <a class="nut nut-do" id="nut-zalo" target="_blank" rel="noopener" data-en="Copy and open Zalo">Chép và mở Zalo</a>
+        <a class="nut nut-vien" id="nut-ig" target="_blank" rel="noopener" data-en="Copy and open Instagram">Chép và mở Instagram</a>
+      </div>
+      <p class="bao" id="bao" role="status" aria-live="polite"></p>
+      <ol class="buoc">
+        <li data-en="Paste the message into the chat and send it.">Dán tin nhắn vào khung chat rồi gửi.</li>
+        <li data-en="We reply with the price and the finish date.">Tụi mình báo giá và ngày xong.</li>
+        <li data-en="You say yes, we start sewing.">Ba mẹ chốt, tụi mình bắt đầu may.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="gap" id="gap" aria-labelledby="h-gap">
+  <div class="mep mep-kem" aria-hidden="true"></div>
+  <div class="khung luoi-gap">
+    <div>
+      <h2 id="h-gap" data-en="Rather make it yourself?">Muốn tự tay làm?</h2>
+      <p data-en="INTO OZ runs craft afternoons for kids and parents around Ecopark. New dates go up on Instagram.">INTO OZ có những buổi làm đồ thủ công cho bé và ba mẹ ở Ecopark. Lịch mới được đăng trên Instagram.</p>
+      <a class="nut nut-do" data-ig target="_blank" rel="noopener" data-en="See new dates on Instagram">Xem lịch trên Instagram</a>
+    </div>
+    <div class="lich">
+      <h3 data-en="Recent ones">Những buổi vừa rồi</h3>
+      <ul>
+        <li><time datetime="2026-12-11">11–13.12</time><span><b>Nạp-xả Bazaar Vol.6</b>Haven Park Square, Ecopark</span></li>
+        <li><time datetime="2026-12-06">06.12</time><span><b data-en="Christmas ornaments">Làm đồ treo Noel</b>Nouri Coffee, 32 Grand Marina</span></li>
+        <li><time datetime="2026-10-31">31.10</time><span><b data-en="Halloween masks">Làm mặt nạ Halloween</b>Tea &amp; Tales, 66 Thảo Nguyên</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="chan">
+  <div class="mep mep-do" aria-hidden="true"></div>
+  <div class="khung">
+    <p class="hieu-lon" aria-hidden="true"><span>into</span> OZ</p>
+    <p class="lienhe"><a id="f-zalo" target="_blank" rel="noopener"></a><a data-ig id="f-ig" target="_blank" rel="noopener"></a></p>
+  </div>
+</footer>
+
+<script src="vendor/three.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/felt.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
